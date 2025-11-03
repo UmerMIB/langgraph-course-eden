@@ -25,6 +25,6 @@ generation_prompt = ChatPromptTemplate.from_messages(
 )
 
 
-llm = ChatOpenAI()
+llm = ChatOpenAI(model="gpt-4.1-nano-2025-04-14", temperature=0.2)
 generate_chain = generation_prompt | llm
 reflect_chain = reflection_prompt | llm
